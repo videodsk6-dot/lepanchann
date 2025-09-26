@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>À propos - Mon Site</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>À propos</h1>
+        <nav>
+            <a href="index.html">Accueil</a>
+            <a href="contact.html">Contact</a>
+            <a href="about.html">À propos</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Qui suis-je ?</h2>
+        <p>Je suis en train d’apprendre à créer un site web statique avec HTML et CSS.</p>
+        <p>Ce projet est un bon exercice pour débuter.</p>
+    </main>
+
+    <footer>
+        <p>© 2025 - Mon Site</p>
+    </footer>
+</body>
+</html>
